@@ -661,12 +661,19 @@ a.value:hover {
   align-items: center;
   justify-content: center;
   padding: calc(var(--header-h, 76px) + 2.5rem) 1.5rem 3.5rem;
+  /* foto del templo como fondo de la página */
+  background:
+    linear-gradient(rgba(11, 11, 12, 0.4), rgba(11, 11, 12, 0.62)),
+    url("assets/em41.png") center / cover no-repeat fixed;
 }
 .login-card {
   width: 100%;
   max-width: 430px;
-  background: var(--surface);
-  border: 1px solid var(--line);
+  /* translúcido como el nav bar: el fondo se ve a través del form */
+  background: rgba(11, 11, 12, 0.45);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 20px;
   padding: 2.75rem 2.5rem;
 }
